@@ -1,0 +1,5 @@
+# La vista previa lleva noindex en cada página hasta que el cliente confirme
+User-agent: *
+Allow: /
+
+Sitemap: https://samuelalexsanche.github.io/arquitecto-de-los-seguros/sitemap.xml
